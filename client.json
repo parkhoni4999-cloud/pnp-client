@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/parkhoni4999-cloud/pnp-client/main/client.json",
+  "client_name": "P&P",
+  "redirect_uris": ["http://127.0.0.1/callback", "http://localhost/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}
